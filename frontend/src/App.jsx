@@ -4,6 +4,9 @@ import Header from './components/Header';
 import CreateFund from './components/CreateFund';
 import FundList from './components/FundList';
 import FundDetail from './components/FundDetail';
+import Login from './components/Login';
+import Register from './components/Register';
+import UserProfile from './components/UserProfile';
 
 /**
  * Componente principal de la aplicación
@@ -17,8 +20,15 @@ function App() {
         <main className="main-content">
           <div className="container">
             <Routes>
-              {/* Ruta principal - redirige a la lista de fondos */}
-              <Route path="/" element={<Navigate to="/fondos" replace />} />
+              {/* Ruta principal - redirige a login */}
+              <Route path="/" element={<Navigate to="/login" replace />} />
+
+              {/* Rutas de autenticación */}
+              <Route path="/login" element={<Login />} />
+              <Route path="/register" element={<Register />} />
+
+              {/* Perfil de usuario */}
+              <Route path="/perfil" element={<UserProfile />} />
 
               {/* Lista de fondos */}
               <Route path="/fondos" element={<FundList />} />
@@ -69,7 +79,7 @@ function Footer() {
     }}>
       <div className="container">
         <p style={{ margin: 0, fontSize: '0.95rem' }}>
-          Sistema de Fondos Grupales - Powered by Stellar Soroban
+          Stellar Pool - Powered by Stellar Soroban
         </p>
         <p style={{ margin: '0.5rem 0 0', fontSize: '0.875rem', opacity: 0.8 }}>
           © 2024 Todos los derechos reservados

@@ -3,6 +3,7 @@ const express = require('express');
 const cors = require('cors');
 const bodyParser = require('body-parser');
 const fundosRoutes = require('./routes/fundos');
+const authRoutes = require('./routes/auth');
 const { initDatabase } = require('./utils/initDatabase');
 
 /**
@@ -24,6 +25,7 @@ app.use((req, res, next) => {
 });
 
 // Rutas
+app.use('/auth', authRoutes);
 app.use('/fundos', fundosRoutes);
 
 // Ruta de health check
@@ -31,7 +33,7 @@ app.get('/health', (req, res) => {
   res.status(200).json({
     status: 'OK',
     timestamp: new Date().toISOString(),
-    service: 'fondo-grupal-backend'
+    service: 'stellar-pool-backend'
   });
 });
 

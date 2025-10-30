@@ -1,7 +1,7 @@
 {
-  "name": "fondo-grupal-frontend",
+  "name": "stellar-pool-frontend",
   "version": "1.0.0",
-  "description": "Frontend para sistema de fondos grupales con Stellar",
+  "description": "Stellar Pool - Frontend para gestión de fondos grupales con Stellar",
   "private": true,
   "dependencies": {
     "react": "^18.2.0",

@@ -1,7 +1,7 @@
 {
-  "name": "fondo-grupal-backend",
+  "name": "stellar-pool-backend",
   "version": "1.0.0",
-  "description": "Backend para sistema de fondos grupales con Stellar",
+  "description": "Stellar Pool - Backend para gestión de fondos grupales con Stellar",
   "main": "src/app.js",
   "keywords": [
     "stellar",

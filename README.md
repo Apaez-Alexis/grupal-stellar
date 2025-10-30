@@ -1,6 +1,6 @@
-# fondo-grupal-stellar
+# Stellar Pool
 
-Sistema de fondos grupales utilizando Soroban de Stellar.
+Sistema de gestión de fondos grupales utilizando Soroban de Stellar.
 
 ## Requisitos Previos
 
