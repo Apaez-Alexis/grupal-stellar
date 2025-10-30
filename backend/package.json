@@ -1,0 +1,33 @@
+{
+  "name": "fondo-grupal-backend",
+  "version": "1.0.0",
+  "description": "Backend para sistema de fondos grupales con Stellar",
+  "main": "src/app.js",
+  "keywords": [
+    "stellar",
+    "soroban",
+    "fondos",
+    "blockchain"
+  ],
+  "author": "",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "db:migrate": "knex migrate:latest",
+    "db:rollback": "knex migrate:rollback",
+    "db:reset": "knex migrate:rollback --all && knex migrate:latest"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "stellar-sdk": "^11.2.2",
+    "dotenv": "^16.3.1",
+    "knex": "^3.0.1",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
